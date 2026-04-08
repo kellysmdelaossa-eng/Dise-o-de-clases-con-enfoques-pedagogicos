@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Routines - Teorías del Aprendizaje</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f7f8;
+    color: #333;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* TITULO */
+h1 {
+    color: #2c7a7b;
+}
+
+/* BOTONES */
+.btn {
+    background: #a8dadc;
+    border: none;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #76c7c0;
+}
+
+/* BOTONES GRANDES */
+.btn-main {
+    display: block;
+    width: 80%;
+    margin: 15px auto;
+    font-size: 18px;
+}
+
+/* SECCIONES */
+.section {
+    display: none;
+    text-align: left;
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SUBMENU */
+.submenu {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* CONTENIDO INTERNO */
+.content-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #edf6f9;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- INICIO -->
+    <div id="home">
+        <h1>"Daily Routines" - Grado 11</h1>
+
+        <button class="btn btn-main" onclick="showSection('conectivismo')">Teoría A: Conectivismo</button>
+        <button class="btn btn-main" onclick="showSection('constructivismo')">Teoría B: Constructivismo</button>
+        <button class="btn btn-main" onclick="showSection('preguntas')">Preguntas Orientadoras</button>
+    </div>
+
+    <!-- CONECTIVISMO -->
+    <div id="conectivismo" class="section">
+        <h2>Teoría A: Conectivismo</h2>
+
+        <p><b>Competencia:</b> Comprende y describe rutinas diarias en inglés interactuando con diferentes fuentes de información.</p>
+
+        <p><b>Objetivo:</b> Reconoce vocabulario mediante recursos digitales y construye descripciones compartiendo información en red.</p>
+
+        <p><b>Saberes previos:</b> Experiencias cotidianas y manejo básico de plataformas web.</p>
+
+        <p><b>Justificación:</b> El aprendizaje ocurre al crear conexiones entre nodos de información en entornos digitales.</p>
+
+        <div class="submenu">
+            <button class="btn" onclick="showContent('conA1')">Actividad 1</button>
+            <button class="btn" onclick="showContent('conA2')">Actividad 2</button>
+            <button class="btn" onclick="showContent('conA3')">Actividad 3</button>
+            <button class="btn" onclick="showContent('conE1')">Evaluación 1</button>
+            <button class="btn" onclick="showContent('conE2')">Evaluación 2</button>
+        </div>
+
+        <div id="conA1" class="content-box" style="display:none;">
+            Video de rutinas diarias. Identificación de acciones y mapa en pizarra digital.  
+            <b>Concepto:</b> Nodo.
+        </div>
+
+        <div id="conA2" class="content-box" style="display:none;">
+            Trabajo en Padlet con imágenes y oraciones en tercera persona.  
+            <b>Concepto:</b> Conectividad.
+        </div>
+
+        <div id="conA3" class="content-box" style="display:none;">
+            Revisión entre grupos y comentarios digitales.  
+            <b>Concepto:</b> Red.
+        </div>
+
+        <div id="conE1" class="content-box" style="display:none;">
+            Lista de cotejo en Padlet evaluando participación.  
+            Evalúa navegación y conexión de información.
+        </div>
+
+        <div id="conE2" class="content-box" style="display:none;">
+            Rúbrica de comentarios en red.  
+            Evalúa interacción y construcción colectiva.
+        </div>
+
+        <button class="btn" onclick="goHome()">Volver</button>
+    </div>
+
+    <!-- CONSTRUCTIVISMO -->
+    <div id="constructivismo" class="section">
+        <h2>Teoría B: Constructivismo</h2>
+
+        <p><b>Competencia:</b> Construye reglas del presente simple a partir de experiencias.</p>
+
+        <p><b>Objetivo:</b> Comprende rutinas, aplica tercera persona y reflexiona sobre su aprendizaje.</p>
+
+        <p><b>Saberes previos:</b> Rutinas personales y verbos básicos.</p>
+
+        <p><b>Justificación:</b> El aprendizaje se construye desde la experiencia y la interacción social.</p>
+
+        <div class="submenu">
+            <button class="btn" onclick="showContent('consA1')">Actividad 1</button>
+            <button class="btn" onclick="showContent('consA2')">Actividad 2</button>
+            <button class="btn" onclick="showContent('consA3')">Actividad 3</button>
+            <button class="btn" onclick="showContent('consE1')">Evaluación 1</button>
+            <button class="btn" onclick="showContent('consE2')">Evaluación 2</button>
+        </div>
+
+        <div id="consA1" class="content-box" style="display:none;">
+            Pregunta generadora sobre rutinas.  
+            <b>Concepto:</b> Saberes previos.
+        </div>
+
+        <div id="consA2" class="content-box" style="display:none;">
+            Entrevistas en pareja y redacción.  
+            <b>Concepto:</b> ZDP.
+        </div>
+
+        <div id="consA3" class="content-box" style="display:none;">
+            Lectura y reflexión guiada.  
+            <b>Concepto:</b> Metacognición.
+        </div>
+
+        <div id="consE1" class="content-box" style="display:none;">
+            Rúbrica de colaboración y uso de gramática.
+        </div>
+
+        <div id="consE2" class="content-box" style="display:none;">
+            Diario de aprendizaje y autorreflexión.
+        </div>
+
+        <button class="btn" onclick="goHome()">Volver</button>
+    </div>
+
+    <!-- PREGUNTAS -->
+    <div id="preguntas" class="section">
+        <h2>Preguntas Orientadoras</h2>
+
+        <ul>
+            <li>Diferencias y similitudes del rol del estudiante.</li>
+            <li>¿Qué teoría es más efectiva y por qué?</li>
+            <li>¿Cómo diseñar una clase híbrida?</li>
+        </ul>
+
+        <button class="btn" onclick="goHome()">Volver</button>
+    </div>
+
+</div>
+
+<script>
+function showSection(sectionId) {
+    document.getElementById("home").style.display = "none";
+
+    let sections = document.querySelectorAll(".section");
+    sections.forEach(sec => sec.style.display = "none");
+
+    document.getElementById(sectionId).style.display = "block";
+}
+
+function goHome() {
+    let sections = document.querySelectorAll(".section");
+    sections.forEach(sec => sec.style.display = "none");
+
+    document.getElementById("home").style.display = "block";
+}
+
+function showContent(contentId) {
+    let contents = document.querySelectorAll(".content-box");
+    contents.forEach(c => c.style.display = "none");
+
+    document.getElementById(contentId).style.display = "block";
+}
+</script>
+
+</body>
+</html>
